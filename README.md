@@ -26,4 +26,4 @@
 Ready to take control of your system's cooling? Head over to the releases page to download the latest version of the application:
 
 👉 [**Download from Releases (`../../releases`)**](../../releases)
-                                 
+                                  
